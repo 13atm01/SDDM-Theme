@@ -9,6 +9,7 @@
   - [First installation way](#one-first-installation-way)
   - [Second installation way](#two-second-installation-way)
   - [Third installation way](#three-third-installation-way)
+  - [Fourth installation way](#four-fourth-installation-way)
 
 - <b>[©️ Copyright](#gift_heart-thanks-to)</b>
 
@@ -119,6 +120,32 @@
     ```
     Search my username "13atm01"
     ```
+### :four: <b>Fourth installation way</b>
+
+- Download file from tag [Releases](https://github.com/13atm01/SDDM-Theme/releases)
+- Choose SDDM Theme you want to install, for example from Wuthering Waves version [Mornye](https://github.com/13atm01/SDDM-Theme/releases/tag/WW-v1.0)
+- Click "Assets"
+- Download the version you want, download the one with the size information not the source code
+- Extract it
+- Open terminal in the SDDM Theme folder you want to install
+- Setup the new SDDM Theme
+    
+    ```
+    sudo ./install.sh
+    ```
+
+- If you want to test/see the theme preview
+
+    ```sh
+    sddm-greeter --test-mode --theme /usr/share/themes/Mornye  #Replace “Mornye” with the version you installed
+    ```
+
+- Restart your SDDM
+
+    ```sh
+    sudo systemctl restart sddm    #Make sure to save all your work before run this command!
+    ```
+- Reboot your PC
 
 ## :gift_heart: Thanks to
  
