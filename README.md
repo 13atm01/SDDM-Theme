@@ -13,6 +13,8 @@
 
 - <b>[©️ Copyright](#gift_heart-thanks-to)</b>
 
+- <b>[📋 Notes](#-notes)</b>
+
 ---
 
 ###### *<p align="right"><sub>SDDM Themes</sub></p>*
@@ -148,7 +150,7 @@
 - Reboot your PC
 
 ## :gift_heart: Thanks to
- 
+
 <a href="https://count.getloli.com/">
     <img src="https://count.getloli.com/get/@SDDM-Theme.github?theme=rule34" title="🇮🇩 Thanks a lot for supporting me 🙂" alt="13atm01" align="right">
 </a>
@@ -163,7 +165,14 @@
 - [KDE Store](https://store.kde.org/)
 - [DeviantArt](https://www.deviantart.com/)
 - [Fandom Website](https://www.fandom.com/)
- 
+- [HTML Color Codes](https://htmlcolorcodes.com/)
+
+## 📋 Notes
+
+- I would be glad if you give star in this repo
+- I'm currently working on an Arknight Endfield version
+- You just need to choose one of the installation methods, not all of them :sweat_smile: and pick the one you think is easiest to follow
+
 <p align="center">
   <a href="#-contents"><kbd> <br> Back to Top <br> </kbd></a>
 </p>
