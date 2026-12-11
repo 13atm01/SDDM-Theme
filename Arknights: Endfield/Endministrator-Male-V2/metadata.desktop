@@ -1,0 +1,14 @@
+[SddmGreeterTheme]
+Name=Endministrator (Male_V2)
+Description=Arknights: Endfield SDDM Theme featuring Endministrator
+Author=Andi Trisna Mukti
+Copyright=(c) 2026 Andi Trisna Mukti
+License=GPL-3.0
+Version=2.0
+Theme-Id=Endministrator-Male-V2
+Theme-API=2.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Screenshot=assets/preview.png
+Type=sddm-theme
+QtVersion=6
