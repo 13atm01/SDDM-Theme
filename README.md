@@ -5,6 +5,7 @@
   - [💮 Wuthering Waves](#sddm-themes)
     - [Mornye Version](#art-preview-theme-)
   - [💮 Arknights: Endfield Version](#1)
+    - [Endministrator Version](#art-preview-theme-endministrator)
 
 - <b>[🔧 Installation](#wrench-installation)</b>
   - [First installation way](#one-first-installation-way)
@@ -36,6 +37,17 @@
 
 <p align="center">
 <a href="https://www.deviantart.com/13andi01/art/SDDM-Themes-(Arknights%3A-Endfield-Version)-1420225844" title="🇮🇩 Thanks a lot for supporting me 🙂"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e66b7e7-6690-440a-a71b-826e8081974a/dnhkd9w-184e9251-0136-4464-a7d9-9bb737d6057c.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvZG5oa2Q5dy0xODRlOTI1MS0wMTM2LTQ0NjQtYTdkOS05YmI3MzdkNjA1N2MucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.uFPW3LXZETy8299365N32srnaqfGppYm_ige5jpvgTs" width="85%"></a>
+</p>
+
+## :art: Preview theme (Endministrator)
+
+<p align="center">
+<a href="https://www.deviantart.com/13andi01/art/SDDM-Theme-%28Female-Endministrator-Version-1%29-1420433820" title="❤️ Female Endministrator ❤️"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e66b7e7-6690-440a-a71b-826e8081974a/dnhotr0-c8519c39-bf83-4ae4-941b-a42c93a94610.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvZG5ob3RyMC1jODUxOWMzOS1iZjgzLTRhZTQtOTQxYi1hNDJjOTNhOTQ2MTAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.yoh1gFpeoshliL4WOXtivENujvsUtFLMmxzRH7YdFJQ" width="49%"></a>
+<a href="https://www.deviantart.com/13andi01/art/SDDM-Theme-%28Male-Endministrator-Version-1%29-1420439041" title="❤️ Male Endministrator ❤️"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e66b7e7-6690-440a-a71b-826e8081974a/dnhoxs1-b3117b9c-16f9-4ab5-a51f-7c588f3bd635.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvZG5ob3hzMS1iMzExN2I5Yy0xNmY5LTRhYjUtYTUxZi03YzU4OGYzYmQ2MzUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.incWwoOfg1x-AqpULf_IeuZjjjKwjT3lZv8-gPjS1TU" width="49%"></a>
+</p>
+<p align="center">
+<a href="https://www.deviantart.com/13andi01/art/SDDM-Theme-%28Female-Endministrator-Version-2%29-1420437117" title="❤️ Female Endministrator ❤️"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e66b7e7-6690-440a-a71b-826e8081974a/dnhowal-870e5ac8-da3c-4ba3-9f6a-46384df9831a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvZG5ob3dhbC04NzBlNWFjOC1kYTNjLTRiYTMtOWY2YS00NjM4NGRmOTgzMWEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.4wpUPbFH4rhBKrXSTdmyrBQ9aJpGfN0eo_1FTe7Belc" width="49%"></a>
+<a href="https://www.deviantart.com/13andi01/art/SDDM-Theme-(Male-Endministrator-Version-2)-1420441056" title="❤️ Male Endministrator ❤️"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e66b7e7-6690-440a-a71b-826e8081974a/dnhozc0-bf93d220-62e7-48cc-bc1d-75b93f050a99.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvZG5ob3pjMC1iZjkzZDIyMC02MmU3LTQ4Y2MtYmMxZC03NWI5M2YwNTBhOTkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ulbWHx2nbKhgdxPMf3wISqezbsDbMxstEfltpdlYCkw" width="49%"></a>
 </p>
 
 ---
@@ -87,7 +99,7 @@
 
 ### :two: <b>Second installation way</b>
 
-- Download file from my KDE Store ([Wuthering Waves Version](https://store.kde.org/p/2382911/))
+- Download file from my KDE Store ([Wuthering Waves Version](https://store.kde.org/p/2382911/)), ([Arknights: Endfield Version](https://store.kde.org/p/2384024/))
 - Extract it
 - Open terminal in the SDDM Theme folder you want to install
 - Setup the new SDDM Theme
@@ -179,8 +191,8 @@
 ## 📋 Notes
 
 - I would be glad if you give star in this repo
-- I'm currently working on an Arknight Endfield version
 - You just need to choose one of the installation methods, not all of them :sweat_smile: and pick the one you think is easiest to follow
+- New version is the theme from the game Arknights: Endfield
 
 <p align="center">
   <a href="#-contents"><kbd> <br> Back to Top <br> </kbd></a>
