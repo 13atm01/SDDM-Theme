@@ -177,7 +177,10 @@
 </a>
 
 - [Wuthering Waves](https://wutheringwaves.kurogames.com/en/main/)
-- [Kuro Games](https://www.kurogames.com/)
+- [KURO GAMES](https://www.kurogames.com/)
+- [Arknights: Endfield](https://endfield.gryphline.com/)
+- [HYPERGRYPH](https://www.hypergryph.com/)
+- [GRYPHLINE](https://www.gryphline.com/)
 - [Google](https://www.google.com/)
 - [GitHub](https://github.com/)
 - [GIMP](https://www.gimp.org/)
@@ -187,6 +190,8 @@
 - [DeviantArt](https://www.deviantart.com/)
 - [Fandom Website](https://www.fandom.com/)
 - [HTML Color Codes](https://htmlcolorcodes.com/)
+- [Warfarin Wiki](https://warfarin.wiki/)
+- [TALOS Wiki](https://endfield.wiki.gg/)
 
 ## 📋 Notes
 
