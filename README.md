@@ -4,6 +4,7 @@
 
   - [💮 Wuthering Waves](#sddm-themes)
     - [Mornye Version](#art-preview-theme-)
+  - [💮 Arknights: Endfield Version](#1)
 
 - <b>[🔧 Installation](#wrench-installation)</b>
   - [First installation way](#one-first-installation-way)
@@ -27,6 +28,14 @@
 
 <p align="center">
 <a href="https://www.deviantart.com/13andi01/art/SDDM-Theme-(Mornye)-1414458439" title="❤️ Mornye ❤️"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e66b7e7-6690-440a-a71b-826e8081974a/dne4r47-e765f85c-b5a4-404a-9445-5a72cbab2a98.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvZG5lNHI0Ny1lNzY1Zjg1Yy1iNWE0LTQwNGEtOTQ0NS01YTcyY2JhYjJhOTgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.5lwea1ejzmB07mAR-0uKnMP3Ep3QRubHtcD5gUvSRAs" width="67%"></a>
+</p>
+
+---
+
+###### <p align="right"><sub>1</sub></p>
+
+<p align="center">
+<a href="https://www.deviantart.com/13andi01/art/SDDM-Themes-(Arknights%3A-Endfield-Version)-1420225844" title="🇮🇩 Thanks a lot for supporting me 🙂"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e66b7e7-6690-440a-a71b-826e8081974a/dnhkd9w-184e9251-0136-4464-a7d9-9bb737d6057c.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvZG5oa2Q5dy0xODRlOTI1MS0wMTM2LTQ0NjQtYTdkOS05YmI3MzdkNjA1N2MucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.uFPW3LXZETy8299365N32srnaqfGppYm_ige5jpvgTs" width="85%"></a>
 </p>
 
 ---
