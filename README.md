@@ -6,6 +6,7 @@
     - [Mornye Version](#art-preview-theme-)
   - [💮 Arknights: Endfield Version](#1)
     - [Endministrator Version](#art-preview-theme-endministrator)
+    - [Liino Version](#art-preview-theme-liino)
 
 - <b>[🔧 Installation](#wrench-installation)</b>
   - [First installation way](#one-first-installation-way)
@@ -48,6 +49,13 @@
 <p align="center">
 <a href="https://www.deviantart.com/13andi01/art/SDDM-Theme-%28Female-Endministrator-Version-2%29-1420437117" title="❤️ Female Endministrator ❤️"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e66b7e7-6690-440a-a71b-826e8081974a/dnhowal-870e5ac8-da3c-4ba3-9f6a-46384df9831a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvZG5ob3dhbC04NzBlNWFjOC1kYTNjLTRiYTMtOWY2YS00NjM4NGRmOTgzMWEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.4wpUPbFH4rhBKrXSTdmyrBQ9aJpGfN0eo_1FTe7Belc" width="49%"></a>
 <a href="https://www.deviantart.com/13andi01/art/SDDM-Theme-(Male-Endministrator-Version-2)-1420441056" title="❤️ Male Endministrator ❤️"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e66b7e7-6690-440a-a71b-826e8081974a/dnhozc0-bf93d220-62e7-48cc-bc1d-75b93f050a99.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvZG5ob3pjMC1iZjkzZDIyMC02MmU3LTQ4Y2MtYmMxZC03NWI5M2YwNTBhOTkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ulbWHx2nbKhgdxPMf3wISqezbsDbMxstEfltpdlYCkw" width="49%"></a>
+</p>
+
+## :art: Preview theme (Liino)
+
+<p align="center">
+<a href="https://www.deviantart.com/13andi01/art/SDDM-Theme-(Liino-Version-1)-1425926866" title="❤️ Liino ❤️"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/1e66b7e7-6690-440a-a71b-826e8081974a/u1t2ik.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvdS8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvdTF0MmlrLnBuZyJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl19.cw04M3VCoPReDv7nz2BzeLCkt3dE0Gcx7e85FYrrr34" width="49%"></a>
+<a href="https://www.deviantart.com/13andi01/art/SDDM-Theme-(Liino-Version-2)-1425928794" title="❤️ Liino ❤️"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/1e66b7e7-6690-440a-a71b-826e8081974a/u1t40e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvdS8xZTY2YjdlNy02NjkwLTQ0MGEtYTcxYi04MjZlODA4MTk3NGEvdTF0NDBlLnBuZyJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl19.DatUGPS0Zea7ODQ0TeYZTsHajEo4JSUd8H3mHj5fvAo" width="49%"></a>
 </p>
 
 ---
@@ -197,7 +205,7 @@
 
 - I would be glad if you give star in this repo
 - You just need to choose one of the installation methods, not all of them :sweat_smile: and pick the one you think is easiest to follow
-- New version is the theme from the game Arknights: Endfield
+- New version is the theme from the game Arknights: Endfield featuring Liino
 
 <p align="center">
   <a href="#-contents"><kbd> <br> Back to Top <br> </kbd></a>
